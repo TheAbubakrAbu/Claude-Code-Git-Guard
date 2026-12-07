@@ -6,7 +6,7 @@
 
 **A [Claude Code](https://docs.anthropic.com/en/docs/claude-code) hook that makes Claude ask before it commits, pushes, or rewrites git history.** Every `git commit`, `git push`, `git reset`, branch deletion, or `gh pr merge` becomes a permission prompt you approve, however the command is dressed up: behind `cd x &&`, inside `bash -c`, or after `git -C "a path with spaces"`.
 
-[![tests](https://github.com/TheAbubakrAbu/Claude-Code-Git-Guard/actions/workflows/tests.yml/badge.svg)](https://github.com/TheAbubakrAbu/Claude-Code-Git-Guard/actions/workflows/tests.yml)
+[![tests](https://github.com/TheAbubakrAbu/Claude-Code-Git-Guard/actions/workflows/tests.yml/badge.svg)](https://github.com/TheAbubakrAbu/Claude-Code-Git-Guard/actions/workflows/tests.yml) [![Latest release](https://img.shields.io/github/v/release/TheAbubakrAbu/Claude-Code-Git-Guard?color=0D96F6)](https://github.com/TheAbubakrAbu/Claude-Code-Git-Guard/releases/latest) [![Claude Code hook](https://img.shields.io/badge/Claude%20Code-hook-D97757?logo=claude&logoColor=white)](https://docs.anthropic.com/en/docs/claude-code) ![Python 3.8+ with no dependencies](https://img.shields.io/badge/Python%203.8%2B-no%20dependencies-3776AB?logo=python&logoColor=white) ![macOS and Linux](https://img.shields.io/badge/macOS%20%C2%B7%20Linux-333333) [![License: MIT](https://img.shields.io/github/license/TheAbubakrAbu/Claude-Code-Git-Guard?color=97CA00)](LICENSE)
 
 Created by **Abubakr Elmallah** on **July 29, 2026**.
 
