@@ -1,5 +1,9 @@
 # Claude Code Git Guard
 
+<a href="https://abubakrelmallah.com/projects/#app-git-guard">
+  <img src="Logo.png" alt="Claude Code Git Guard logo" width="120"/>
+</a>
+
 **A [Claude Code](https://docs.anthropic.com/en/docs/claude-code) hook that makes Claude ask before it commits, pushes, or rewrites git history.** Every `git commit`, `git push`, `git reset`, branch deletion, or `gh pr merge` becomes a permission prompt you approve, however the command is dressed up: behind `cd x &&`, inside `bash -c`, or after `git -C "a path with spaces"`.
 
 [![tests](https://github.com/TheAbubakrAbu/Claude-Code-Git-Guard/actions/workflows/tests.yml/badge.svg)](https://github.com/TheAbubakrAbu/Claude-Code-Git-Guard/actions/workflows/tests.yml)
